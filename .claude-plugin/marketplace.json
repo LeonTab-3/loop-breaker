@@ -1,0 +1,14 @@
+{
+  "name": "loop-breaker",
+  "owner": {
+    "name": "LeonTab-3"
+  },
+  "description": "Stops Claude Code from re-running the same failing command over and over.",
+  "plugins": [
+    {
+      "name": "loop-breaker",
+      "source": "./",
+      "description": "Stops Claude Code from re-running the same failing command over and over."
+    }
+  ]
+}
